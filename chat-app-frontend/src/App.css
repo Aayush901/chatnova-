@@ -1,0 +1,42 @@
+.chat-container {
+  display: flex;
+  height: 100vh;
+}
+
+.sidebar {
+  width: 30%;
+  background: white;
+  border-right: 1px solid #ddd;
+}
+
+.chat-box {
+  width: 70%;
+  display: flex;
+  flex-direction: column;
+  background: #e5ddd5;
+}
+
+.messages {
+  flex: 1;
+  padding: 20px;
+}
+
+.message {
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+}
+
+.sent {
+  background: #dcf8c6;
+  align-self: flex-end;
+}
+
+.received {
+  background: white;
+}
+
+.input-area {
+  display: flex;
+  padding: 10px;
+}
